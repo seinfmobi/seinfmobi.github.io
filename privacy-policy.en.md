@@ -30,7 +30,9 @@ Turning sync off keeps records already downloaded to your device and does not au
 
 To search for securities or cryptocurrencies and retrieve quotes, historical prices, exchange rates, dividends and company information, the App sends necessary query information to the data sources you use. This may include search terms, ticker symbols, trading pairs, currencies and date ranges.
 
-Data sources used by the current version include Yahoo Finance, Sina Finance, Tencent Finance, the Taiwan Stock Exchange, FinMind, East Money, StockAnalysis, Frankfurter and Coinbase. Actual requests depend on the market, feature, data source settings and source assigned to the asset.
+Market quotes, historical prices, exchange rates, dividends and company information are provided by third-party data services. The sources used and requests made depend on the market, feature, data source settings and source assigned to the asset.
+
+Data publication schedules, market trading status, network connections and cache updates may cause delays, omissions, errors or subsequent revisions. The App does not guarantee that data is always real-time, accurate or complete. This information is provided for asset record keeping and reference; it is not investment advice, a trading instruction or a promise of returns. Before making a trading decision, verify the relevant information through official channels such as exchanges or financial institutions.
 
 These queries do not require your complete account list, holding quantities, transaction costs or account balances. Providers receiving network requests can obtain connection information such as your IP address and the request time, and may process queries and access logs under their own policies.
 
