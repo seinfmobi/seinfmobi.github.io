@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-Hans" id="top">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="滚雪球 Snowball 技术支持：资产录入、iCloud 同步、备份、行情、Pro 订阅与 Agent 连接。">
+<link rel="canonical" href="https://seinfmobi.github.io/support/zh/">
+<link rel="alternate" hreflang="zh-Hans" href="https://seinfmobi.github.io/support/zh/">
+<link rel="alternate" hreflang="zh-Hant" href="https://seinfmobi.github.io/support/zh-hant/">
+<link rel="alternate" hreflang="en" href="https://seinfmobi.github.io/support/">
+<link rel="alternate" hreflang="ja" href="https://seinfmobi.github.io/support/ja/">
+<link rel="alternate" hreflang="ko" href="https://seinfmobi.github.io/support/ko/">
+<link rel="alternate" hreflang="x-default" href="https://seinfmobi.github.io/support/">
+<title>滚雪球使用帮助</title>
+<style>
+:root{color-scheme:light;--ink:#202124;--muted:#666;--link:#2459a6;--rule:#dedede}
+*{box-sizing:border-box}
+html{background:#fff;scroll-padding-top:24px}
+body{margin:0;color:var(--ink);font:17px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",sans-serif;-webkit-text-size-adjust:100%}
+.document{max-width:900px;margin:0 auto;padding:36px 48px 44px}
+header{display:flex;justify-content:flex-end;margin-bottom:48px}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;font-size:14px;line-height:1.5}
+nav a{color:var(--muted);padding:10px 0;text-decoration:none;white-space:nowrap}
+nav a[aria-current=page]{color:var(--ink);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+a{color:var(--link);text-underline-offset:3px;overflow-wrap:anywhere}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--link);outline-offset:5px;border-radius:2px}
+.skip{position:absolute;top:8px;left:16px;padding:8px 12px;background:#fff;transform:translateY(-180%)}
+.skip:focus{transform:none}
+main{min-width:0}
+h1,h2,h3{font-weight:500;line-height:1.4;overflow-wrap:anywhere;text-wrap:pretty}
+h1{font-size:38px;letter-spacing:-.7px;margin:0 0 34px}
+h2{font-size:25px;letter-spacing:-.3px;margin:40px 0 18px}
+h3{font-size:20px;margin:26px 0 14px}
+p{margin:0 0 20px;overflow-wrap:anywhere}
+ul{padding-left:26px;margin:0 0 20px}
+li{padding-left:2px;margin:8px 0}
+footer{border-top:1px solid var(--rule);padding-top:22px;margin-top:48px;color:var(--muted);font-size:13px}
+@media(max-width:600px){.document{padding:20px 24px 32px}header{margin-bottom:32px}nav{gap:8px 20px}h1{font-size:30px;margin-bottom:26px}h2{font-size:23px;margin-top:34px}body{font-size:16px}}
+@media(max-width:350px){.document{padding-left:20px;padding-right:20px}nav{gap:8px 16px}h1{font-size:28px}}
+@media print{.document{max-width:none;padding:0}header,.skip,footer{display:none}h1{font-size:26pt}h2{font-size:17pt;break-after:avoid}h3{break-after:avoid}body{font-size:11pt;color:#000}a{color:inherit}}
+
+.eyebrow{color:var(--muted);font-size:14px;letter-spacing:.2px;margin-bottom:12px}
+.intro{font-size:18px;line-height:1.8;max-width:680px}
+.contact-link{display:inline-block;margin:0 0 24px}
+.contents{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:22px 0;margin:8px 0 36px}
+.contents ul{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 28px;padding:0;margin:0}
+.contents li{padding:0;margin:0;min-width:0}
+.contents a{display:block;padding:5px 0}
+footer{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}
+footer a{color:var(--muted)}
+@media(max-width:600px){.intro{font-size:17px}.contents ul{grid-template-columns:1fr}header{margin-bottom:28px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">跳至正文</a>
+<div class="document">
+<header><nav aria-label="语言"><a href="/support/zh/" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a>
+<a href="/support/zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+<a href="/support/" lang="en" hreflang="en">English</a>
+<a href="/support/ja/" lang="ja" hreflang="ja">日本語</a>
+<a href="/support/ko/" lang="ko" hreflang="ko">한국어</a></nav></header>
+<main id="content" tabindex="-1">
+<p class="eyebrow">Snowball · iPhone · iPad · Mac</p>
+<h1>滚雪球使用帮助</h1>
+<p class="intro">这里整理了投资账本的常见问题。如果仍需帮助，欢迎通过邮件联系我们。</p>
+<a class="contact-link" href="mailto:seinf.mobi@gmail.com?subject=Snowball%20support">邮件联系支持 · seinf.mobi@gmail.com</a>
+<nav class="contents" aria-label="本页内容"><ul><li><a href="#getting-started">开始使用</a></li><li><a href="#sync-backup">iCloud 同步与备份</a></li><li><a href="#market-data">行情与计算</a></li><li><a href="#subscriptions">免费版与 Pro</a></li><li><a href="#agent">Agent 连接</a></li><li><a href="#contact">联系我们</a></li></ul></nav>
+<section aria-labelledby="getting-started"><h2 id="getting-started">开始使用</h2>
+<h3>如何录入之前已经持有的资产？</h3>
+<p>通过「快速录入」添加投资持仓或现金余额。投资持仓填写持有数量与平均成本；如果记录的是一笔新的买入，请选择「记一笔买入」，填写成交日期、价格和费用。</p>
+<h3>可以管理哪些资产？</h3>
+<p>可以记录股票、ETF、基金、加密资产及现金，按账户和币种管理，也可用自定义组合整理投资。行情与历史数据的可用范围取决于市场和已启用的数据源。</p></section>
+<section aria-labelledby="sync-backup"><h2 id="sync-backup">iCloud 同步与备份</h2>
+<h3>我的账本保存在哪里？</h3>
+<p>账本保存在设备本地。启用 iCloud 同步后，可在你自己的设备间同步支持的记录。基础记账无需单独注册滚雪球账户。其他信息处理方式请参阅隐私政策。</p>
+<h3>为什么另一台设备没有显示我的记录？</h3>
+<ul><li>确认两台设备登录相同的 iCloud Apple 账户，已开启 iCloud 云盘，并允许滚雪球使用 iCloud。</li><li>在两台设备的设置中查看「iCloud 同步」状态。如果调整过同步开关，请完全退出并重新打开 App。</li><li>保持两台设备网络正常，并让 App 处于打开状态，查看是否有同步错误。账户已连接不等于全部记录已经下载完成。</li></ul>
+<p>如果错误持续，请提供错误文字及两台设备的 App 版本联系我们。在调整账本或重新安装之前，先导出一份备份。</p>
+<h3>如何备份或恢复记录？</h3>
+<p>在 App 的数据设置中打开「导入与导出」。JSON 备份适合恢复支持的账本记录，CSV 适合表格处理。导入前请核对预览；若选择替换现有账本，导入记录会取代现有内容，请先导出备份。</p></section>
+<section aria-labelledby="market-data"><h2 id="market-data">行情与计算</h2>
+<h3>为什么价格没有更新或无法加载？</h3>
+<p>在设置的「数据源」中检查已启用的来源，并进行连接检查。可用性取决于资产、交易时段与数据提供方。第三方行情和历史数据可能存在延迟、遗漏或修订。</p>
+<h3>为什么收益与券商显示不同？</h3>
+<p>请核对数量、初始成本、交易日期、手续费、分红和资金记录。行情、汇率、成本计算方式及记录完整程度可能影响结果。反馈差异时，提供已隐藏私人信息的小例子通常比整份账本更有帮助。</p></section>
+<section aria-labelledby="subscriptions"><h2 id="subscriptions">免费版与 Pro</h2>
+<h3>免费版包含什么？</h3>
+<p>免费版最多管理 10 项当前持有的投资资产，跨账户的同一标的合并计数，清仓后释放名额。账户、自定义组合与现金账户不受此额度限制，其他功能免费开放。Pro 可解除投资资产数量限制。</p>
+<h3>已经购买 Pro，但没有显示开通怎么办？</h3>
+<p>请确认 App Store 使用的是购买时的 Apple 账户，保持网络连接，在滚雪球的 Pro 页面选择「恢复购买」。如果仍未恢复，请将 App 版本和错误提示通过邮件发给我们。</p>
+<ul class="resources"><li><a href="https://support.apple.com/108096">Apple 恢复购买帮助</a></li></ul>
+<h3>如何管理订阅或申请退款？</h3>
+<p>可在 Apple 账户的订阅设置中管理续订或取消订阅。App Store 付款和退款申请由 Apple 处理，退款资格与结果以 Apple 的审核为准。</p>
+<ul class="resources"><li><a href="https://apps.apple.com/account/subscriptions">管理 Apple 订阅</a></li><li><a href="https://reportaproblem.apple.com/">向 Apple 申请退款</a></li></ul></section>
+<section aria-labelledby="agent"><h2 id="agent">Agent 连接</h2>
+<h3>如何连接 AI 客户端？</h3>
+<p>Agent 访问为可选功能，需要另外配置兼容的 MCP 客户端。Mac 版在本地 Agent 设置中开启 MCP 服务，并保持滚雪球运行且处于解锁状态；客户端需能连接这台 Mac 上的本地服务。</p>
+<p>iPhone 或 iPad 开启本地 Agent 访问后，请保持该页面在前台打开，并从同一可信局域网内的客户端连接。离开页面、切到后台或锁屏会停止访问。仅支持云端连接器的客户端无法直接访问这个本地地址。</p>
+<h3>滚雪球内置 AI 聊天吗？</h3>
+<p>滚雪球提供账本访问接口，不内置聊天模型。外部客户端及其服务提供方决定如何处理获取的数据，请了解其规则后再授权。你可以在 Agent 设置中调整权限或关闭服务。</p></section>
+<section aria-labelledby="contact"><h2 id="contact">联系我们</h2>
+<p>使用问题、错误反馈或功能建议，请发送邮件至 <a href="mailto:seinf.mobi@gmail.com">seinf.mobi@gmail.com</a>，并尽量提供：</p>
+<ul><li>设备型号、系统版本和滚雪球版本。</li><li>期望发生什么、实际发生什么，以及可复现的操作步骤。</li><li>必要时提供完整错误文字，或已经隐藏私人信息的截图。</li></ul>
+<p>请不要发送账户密码、付款信息、钱包私钥、助记词或未脱敏的整份账本，只提供说明问题所需的信息。</p></section>
+</main>
+<footer><span>Snowball · 滚雪球</span><a href="/privacy/zh/">隐私政策</a>
+<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">使用条款</a>
+<a href="#top">回到顶部</a></footer>
+</div>
+</body>
+</html>
